@@ -1,7 +1,0 @@
-function commit {
-    param([string]$msg = "Update project")
-    Set-Location "$env:USERPROFILE\Projects\minecraft-game"
-    git add .
-    git commit -m "$msg"
-    git push origin main
-}
