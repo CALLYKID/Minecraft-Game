@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://c24rfndrofmlw"]
+
+[ext_resource type="PackedScene" uid="uid://c26k7ta8xnmgg" path="res://models/Block_Blank.gltf" id="1_xl1gl"]
+[ext_resource type="PackedScene" uid="uid://bbrqvthc0nhpm" path="res://models/Block_Brick.gltf" id="2_5x58u"]
+[ext_resource type="PackedScene" uid="uid://cp1gu0xmsc6qv" path="res://models/Block_Cheese.gltf" id="3_w60hs"]
+[ext_resource type="PackedScene" uid="uid://b88o1hd7ilwey" path="res://models/Block_Coal.gltf" id="4_ic3an"]
+[ext_resource type="PackedScene" uid="uid://cjlr3458572k0" path="res://models/Block_Crate.gltf" id="5_s0i7d"]
+[ext_resource type="PackedScene" uid="uid://qaob1qndjysw" path="res://models/Block_Crystal.gltf" id="6_yfapm"]
+[ext_resource type="PackedScene" uid="uid://2wutcy2mdty" path="res://models/Block_Diamond.gltf" id="7_m64mq"]
+[ext_resource type="PackedScene" uid="uid://dvsjdjbb3v2dr" path="res://models/Block_Dirt.gltf" id="8_03jfd"]
+[ext_resource type="PackedScene" uid="uid://ccchspv47yhbu" path="res://models/Block_Grass.gltf" id="9_wrnuw"]
+[ext_resource type="PackedScene" uid="uid://bfxpv8ijpwap3" path="res://models/Block_GreyBricks.gltf" id="10_gl5s0"]
+[ext_resource type="PackedScene" uid="uid://d2jn7gnw1dhwi" path="res://models/Block_Ice.gltf" id="11_s5mrl"]
+[ext_resource type="PackedScene" uid="uid://chq0tytv4np1e" path="res://models/Block_Metal.gltf" id="12_fcfn4"]
+[ext_resource type="PackedScene" uid="uid://dcpmo75beyxt" path="res://models/Block_Snow.gltf" id="13_cny3s"]
+[ext_resource type="PackedScene" uid="uid://3bios3dleue1" path="res://models/Block_Stone.gltf" id="14_4134y"]
+[ext_resource type="PackedScene" uid="uid://b7jv5mxom7pgb" path="res://models/Block_WoodPlanks.gltf" id="15_keoep"]
+
+[node name="Blocks" type="Node3D" unique_id=760631527]
+
+[node name="Block_Blank" parent="." unique_id=1851259990 instance=ExtResource("1_xl1gl")]
+
+[node name="Block_Brick" parent="." unique_id=1819941357 instance=ExtResource("2_5x58u")]
+
+[node name="Block_Cheese" parent="." unique_id=93507658 instance=ExtResource("3_w60hs")]
+
+[node name="Block_Coal" parent="." unique_id=591227598 instance=ExtResource("4_ic3an")]
+
+[node name="Block_Crate" parent="." unique_id=1633125046 instance=ExtResource("5_s0i7d")]
+
+[node name="Block_Crystal" parent="." unique_id=2116265581 instance=ExtResource("6_yfapm")]
+
+[node name="Block_Diamond" parent="." unique_id=558348761 instance=ExtResource("7_m64mq")]
+
+[node name="Block_Dirt" parent="." unique_id=479921827 instance=ExtResource("8_03jfd")]
+
+[node name="Block_Grass" parent="." unique_id=2085451702 instance=ExtResource("9_wrnuw")]
+
+[node name="Block_GreyBricks" parent="." unique_id=797273076 instance=ExtResource("10_gl5s0")]
+
+[node name="Block_Ice" parent="." unique_id=292714163 instance=ExtResource("11_s5mrl")]
+
+[node name="Block_Metal" parent="." unique_id=996941272 instance=ExtResource("12_fcfn4")]
+
+[node name="Block_Snow" parent="." unique_id=1145242326 instance=ExtResource("13_cny3s")]
+
+[node name="Block_Stone" parent="." unique_id=2083029493 instance=ExtResource("14_4134y")]
+
+[node name="Block_WoodPlanks" parent="." unique_id=1250284651 instance=ExtResource("15_keoep")]
