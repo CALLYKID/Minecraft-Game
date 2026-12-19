@@ -19,5 +19,9 @@ shape = SubResource("CapsuleShape3D_jmpqu")
 [node name="Camera3D" type="Camera3D" parent="." unique_id=749277332]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4, 0)
 
+[node name="RayCast3D" type="RayCast3D" parent="Camera3D" unique_id=2054951392]
+target_position = Vector3(0, 0, -8)
+
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2021719387]
+visible = false
 mesh = SubResource("CapsuleMesh_jmpqu")

@@ -11,15 +11,14 @@
 [ext_resource type="Texture2D" uid="uid://bu37emejrj777" path="res://models/Grass_Blocks_PixelArt.png" id="9_s0i7d"]
 [ext_resource type="Texture2D" uid="uid://bis2syoovg4dc" path="res://models/Ice_Blocks_PixelArt.png" id="10_yfapm"]
 [ext_resource type="Texture2D" uid="uid://chpoktbq5atj8" path="res://models/Leaves_Blocks_PixelArt.png" id="11_m64mq"]
+[ext_resource type="Texture2D" uid="uid://d1qw05xs2ne3o" path="res://models/Wood_Blocks_PixelArt.png" id="12_nnip7"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_03jfd"]
-load_path = "res://.godot/imported/Block_Blank_Atlas.png-9cce4b094625c6dc20749f090912d6ad.s3tc.ctex"
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v4dsl"]
 resource_name = "Atlas"
 cull_mode = 2
 albedo_texture = SubResource("CompressedTexture2D_03jfd")
-roughness = 0.5
 texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 
@@ -64,7 +63,6 @@ size = Vector3(2, 2, 2)
 resource_name = "Blocks_Pixelart"
 cull_mode = 2
 albedo_texture = ExtResource("1_mpxed")
-roughness = 0.5
 texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 
@@ -104,7 +102,6 @@ shadow_mesh = SubResource("ArrayMesh_a7bxh")
 resource_name = "Blocks_Pixelart"
 cull_mode = 2
 albedo_texture = ExtResource("2_nnip7")
-roughness = 0.5
 texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 
@@ -144,7 +141,6 @@ shadow_mesh = SubResource("ArrayMesh_pp14q")
 resource_name = "Blocks_Pixelart"
 cull_mode = 2
 albedo_texture = ExtResource("3_6nsvg")
-roughness = 0.5
 texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 
@@ -184,7 +180,6 @@ shadow_mesh = SubResource("ArrayMesh_o4ads")
 resource_name = "Blocks_Pixelart"
 cull_mode = 2
 albedo_texture = ExtResource("4_x152s")
-roughness = 0.5
 texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 
@@ -224,7 +219,6 @@ shadow_mesh = SubResource("ArrayMesh_lxow4")
 resource_name = "Blocks_Pixelart"
 cull_mode = 2
 albedo_texture = ExtResource("5_xl1gl")
-roughness = 0.5
 texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 
@@ -264,7 +258,6 @@ shadow_mesh = SubResource("ArrayMesh_u22t0")
 resource_name = "Blocks_Pixelart"
 cull_mode = 2
 albedo_texture = ExtResource("6_5x58u")
-roughness = 0.5
 texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 
@@ -304,7 +297,6 @@ shadow_mesh = SubResource("ArrayMesh_4n373")
 resource_name = "Blocks_Pixelart"
 cull_mode = 2
 albedo_texture = ExtResource("7_w60hs")
-roughness = 0.5
 texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 
@@ -344,7 +336,6 @@ shadow_mesh = SubResource("ArrayMesh_bwtog")
 resource_name = "Blocks_Pixelart"
 cull_mode = 2
 albedo_texture = ExtResource("8_ic3an")
-roughness = 0.5
 texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 
@@ -384,7 +375,6 @@ shadow_mesh = SubResource("ArrayMesh_7r20x")
 resource_name = "Blocks_Pixelart"
 cull_mode = 2
 albedo_texture = ExtResource("9_s0i7d")
-roughness = 0.5
 texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 
@@ -424,7 +414,6 @@ shadow_mesh = SubResource("ArrayMesh_n4l0g")
 resource_name = "Blocks_Pixelart"
 cull_mode = 2
 albedo_texture = ExtResource("10_yfapm")
-roughness = 0.5
 texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 
@@ -464,7 +453,6 @@ shadow_mesh = SubResource("ArrayMesh_vf45u")
 resource_name = "Blocks_Pixelart"
 cull_mode = 2
 albedo_texture = ExtResource("11_m64mq")
-roughness = 0.5
 texture_filter = 2
 metadata/_gltf_primary_texture_coord = 0
 
@@ -499,6 +487,45 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_gqdq5")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tr2ja"]
+resource_name = "Blocks_Pixelart"
+cull_mode = 2
+albedo_texture = ExtResource("12_nnip7")
+texture_filter = 2
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_sxr8v"]
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
+"name": "Blocks_Pixelart",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAAAAAAD/////AAAAAAAA//8AAAAA//8AAAAAAAD///////8AAAAAAAD//wAAAAD/////AAD//wAA//8AAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_jjaxq"]
+resource_name = "Wood_Cube_601"
+_surfaces = [{
+"aabb": AABB(-1, -1, -1, 2, 2, 2),
+"attribute_data": PackedByteArray("cDLvmDEAsWZwMrFmMQDvmHAy75gxALFmcDKxZjEA75hwMu+YMQCxZnAysWYxAO+YcDLvmDEAsWZwMrFmMQDvmMgzev8HZjzNB2Z6/8gzPM0HZjzNyDN6/8gzPM0HZnr/"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_tr2ja"),
+"name": "Blocks_Pixelart",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAAAA////////AAD//wAA//8AAP////8AAAAA/////wAAAAD/v/////////+//////wAA/7///wAA////v///AAD//wCAAAD/////AID///////8AgAAAAAD//wCAAAAAAP///78AAP//AAD/vwAA//////+/AAAAAAAA/7///wAAAABU1QAAAAD//1TV//8AAP//VNUAAAAAAABU1f///////1TVAAD//wAAVNX/////AABU1QAA/////1TV/3////9/////f////3////9/AAD/fwAA/38AAP9/AAD/f////3////9/////f////3////9/////f////3///6oqVNWqKlTVqipU1aoqVNWqqqqqqqqqqqqqqqqqqqqq")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_sxr8v")
 
 [node name="Blocks" type="Node3D" unique_id=760631527]
 
@@ -607,4 +634,12 @@ mesh = SubResource("ArrayMesh_vol6k")
 [node name="StaticBody3D" type="StaticBody3D" parent="Leaves" unique_id=557251713]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Leaves/StaticBody3D" unique_id=246786972]
+shape = SubResource("BoxShape3D_jmpqu")
+
+[node name="Wood" type="MeshInstance3D" parent="." unique_id=1483760549]
+mesh = SubResource("ArrayMesh_jjaxq")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Wood" unique_id=29558592]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Wood/StaticBody3D" unique_id=1122961155]
 shape = SubResource("BoxShape3D_jmpqu")
