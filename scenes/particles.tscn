@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://c1xt5v73xpqip"]
+
+[ext_resource type="Script" uid="uid://cjgwumc1fxma" path="res://scripts/particles.gd" id="1_xmlf0"]
+
+[sub_resource type="Curve" id="Curve_ynjm5"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.67666674, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="CurveTexture" id="CurveTexture_lekp7"]
+curve = SubResource("Curve_ynjm5")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_aqf4a"]
+emission_shape = 3
+emission_box_extents = Vector3(1, 1, 1)
+direction = Vector3(0, 1, 0)
+spread = 30.0
+initial_velocity_min = 1.0
+initial_velocity_max = 2.0
+scale_min = 0.79999995
+scale_max = 1.4
+scale_curve = SubResource("CurveTexture_lekp7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2sh20"]
+albedo_color = Color(0.85253733, 0.3909912, 0.07922273, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_nayfy"]
+material = SubResource("StandardMaterial3D_2sh20")
+size = Vector3(0.2, 0.2, 0.2)
+
+[node name="Particles" type="GPUParticles3D" unique_id=732292827]
+emitting = false
+amount = 32
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_aqf4a")
+draw_pass_1 = SubResource("BoxMesh_nayfy")
+script = ExtResource("1_xmlf0")
+
+[connection signal="finished" from="." to="." method="_on_finished"]

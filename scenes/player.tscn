@@ -1,6 +1,10 @@
 [gd_scene format=3 uid="uid://bbcvs8xsfhop2"]
 
 [ext_resource type="Script" uid="uid://dxxgy5lt4qskj" path="res://scripts/player.gd" id="1_3vyb7"]
+[ext_resource type="Texture2D" uid="uid://dh5f3rpdewbdw" path="res://resources/icons/grass.png" id="2_jej6c"]
+[ext_resource type="Texture2D" uid="uid://bfs3onpxs8fga" path="res://resources/icons/dirt.tres" id="3_f1ej7"]
+[ext_resource type="Texture2D" uid="uid://c0k6i2v1mg4ea" path="res://resources/icons/ice.png" id="4_oprun"]
+[ext_resource type="Texture2D" uid="uid://jl8pt67kdu7n" path="res://resources/icons/diamond.png" id="5_a8ls1"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_jmpqu"]
 radius = 0.8
@@ -9,6 +13,9 @@ height = 3.6
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_jmpqu"]
 radius = 0.8
 height = 3.6
+
+[sub_resource type="LabelSettings" id="LabelSettings_jmpqu"]
+font_size = 35
 
 [node name="Player" type="CharacterBody3D" unique_id=142113764]
 script = ExtResource("1_3vyb7")
@@ -25,3 +32,45 @@ target_position = Vector3(0, 0, -8)
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2021719387]
 visible = false
 mesh = SubResource("CapsuleMesh_jmpqu")
+
+[node name="Hotbar" type="ItemList" parent="." unique_id=1716010126]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -183.0
+offset_top = -76.0
+offset_right = 161.0
+grow_horizontal = 2
+grow_vertical = 0
+auto_width = true
+auto_height = true
+item_count = 4
+max_columns = 4
+same_column_width = true
+fixed_column_width = 80
+item_0/text = "1"
+item_0/icon = ExtResource("2_jej6c")
+item_1/text = "2"
+item_1/icon = ExtResource("3_f1ej7")
+item_2/text = "3"
+item_2/icon = ExtResource("4_oprun")
+item_3/text = "4"
+item_3/icon = ExtResource("5_a8ls1")
+
+[node name="SaveNotification" type="Label" parent="." unique_id=254048814]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -182.0
+offset_top = -145.0
+offset_right = 190.0
+offset_bottom = -96.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Level Saved to Device!"
+label_settings = SubResource("LabelSettings_jmpqu")
